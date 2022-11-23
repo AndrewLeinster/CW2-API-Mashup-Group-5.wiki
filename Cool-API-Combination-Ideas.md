@@ -17,6 +17,11 @@
 * Job search engine
 * Nutritionix - nutrition base
 * FBI wanted
+* BreezoPollen Meter - Daily forecast and pollen data based on location
+* IQ Air - Air quality and weather data
+* Website carbon - estimates carbon impact of loading webpages
+* Code:: Stats - time tracking for programers
+
 Abstraccd "O"t IP geolocation - geolocate website visitors from IPs
 
 # API Ideas
