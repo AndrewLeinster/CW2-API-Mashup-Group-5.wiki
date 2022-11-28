@@ -1,3 +1,7 @@
+# API Ideas
+* City Bikes combined with weather data/pollen data to see if weather is good to cycle in
+* Combine random password generator with passwords which have previously been exposed to check password security
+
 
 # Cool APIS
 * Email rep - email address threat and risk protection
@@ -22,7 +26,5 @@
 * Website carbon - estimates carbon impact of loading webpages
 * Code:: Stats - time tracking for programers
 
-# API Ideas
-* City Bikes combined with weather data/pollen data to see if weather is good to cycle in
-* Combine random password generator with passwords which have previously been exposed to check password security
+
 
