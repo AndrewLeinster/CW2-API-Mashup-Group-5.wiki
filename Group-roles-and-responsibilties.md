@@ -1,9 +1,9 @@
 ## Group roles
-* Laura - 
-* Andrew - 
-* Adam -
-* Iona - 
+* Laura - JS
+* Andrew - Organisation
+* Adam - HTMl
+* Iona - CSS/design
 * Oscar - 
-* Rickie -
+* Rickie - Lead problem fixer
 
-## Group responsibilties
+## Group responsibilities
