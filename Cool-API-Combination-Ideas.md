@@ -22,8 +22,6 @@
 * Website carbon - estimates carbon impact of loading webpages
 * Code:: Stats - time tracking for programers
 
-Abstraccd "O"t IP geolocation - geolocate website visitors from IPs
-
 # API Ideas
 * City Bikes combined with weather data/pollen data to see if weather is good to cycle in
 * Combine random password generator with passwords which have previously been exposed to check password security
