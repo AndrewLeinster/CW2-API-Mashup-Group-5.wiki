@@ -27,6 +27,5 @@ Abstraccd "O"t IP geolocation - geolocate website visitors from IPs
 # API Ideas
 * Purple Air - Air quality monitoring - combine with location
 * City Bikes combined with weather data - check if it would be good weather to cycle
-* Roots and rain OCR - HIRAK OCR
 * Combine random password generator with passwords which have previously been exposed to check password security
 * Spotify API combine with IP API
