@@ -19,3 +19,4 @@ expected weather at time of booking
 
 # Fun page - extra API - we have time
 https://cataas.com/#/
+https://dog.ceo/dog-api/documentation/random
