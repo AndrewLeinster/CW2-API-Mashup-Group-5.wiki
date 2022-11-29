@@ -1,0 +1,1 @@
+This is the place where we will store all of the notes from our meetings
