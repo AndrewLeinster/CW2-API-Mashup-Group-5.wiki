@@ -1,4 +1,28 @@
-# Meeting 2 - 29/11/22
+# Meeting 1 - 23/11/22
+### People attended
+Andrew, Adam, Iona, Laura
+
+### Things done at meeting
+* Got set up with our GitHub repository
+* Looked over API ideas together and made a list of cool APIs and also combination idea
+
+### To do
+* All look individually at APIs and come up with a couple of options we like for next meeting
+
+# Meeting 2 - 28/11/22
+### People attended
+Andrew, Ricky, Adam, Iona, Laura
+
+### Things done at meeting
+* Spoke to Mike and got advice on which API combinations would work
+* Decided on combination of City Bikes and weather APIs
+* Decided to add a final page with a fun API
+* Worked on this weeks coursework
+
+### To do
+* Start working on project tomorrow at next meeting
+
+# Meeting 3 - 29/11/22
 ### People attended
 Andrew, Ricky, Adam, Iona, Laura
 
@@ -6,7 +30,7 @@ Andrew, Ricky, Adam, Iona, Laura
 * Gone over our plan for using github as a team and branch protection so we all know how to use reviews/branches/issues
 * Assigned tasks and roles to everyone present
 
-### Things to work on
+### To do
 * Adam to work on basic html pages for website using bootstrap
 * Iona to look at and choose colour palettes and make a style guide
 * Ricky looking at adding description text to the homepage
