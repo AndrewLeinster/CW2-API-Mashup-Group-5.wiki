@@ -1,5 +1,3 @@
-# CW2 Style Guide
-
 ## NavBar
 Class: navbarStyle
 
