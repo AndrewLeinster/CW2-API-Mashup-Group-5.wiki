@@ -16,6 +16,7 @@ Andrew, Ricky, Adam, Iona, Laura
 ### Things done at meeting
 * Spoke to Mike and got advice on which API combinations would work
 * Decided on combination of City Bikes and weather APIs
+
 * Decided to add a final page with a fun API
 * Worked on this weeks coursework
 
