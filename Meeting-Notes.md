@@ -37,3 +37,16 @@ Andrew, Ricky, Adam, Iona, Laura
 * Ricky looking at adding description text to the homepage
 * Andrew to create background image for homepage
 * Laura to start on fun test page to practice how our pages will work
+
+
+# Meeting 4 - 2/12/22
+### People attended
+Andrew, Adam, Iona, Laura
+
+### Things done at meeting
+* Organised our repository with folders.
+* Figured out what needed to be done next
+
+### To do
+* Start JS on homepage
+* Fix file linking
