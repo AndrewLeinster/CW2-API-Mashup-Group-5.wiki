@@ -69,7 +69,7 @@ Everyone!
 * Iona did some work on creating saveable favourites between sessions
 
 
-### To do:
+### To do
 * Fill in all filler text
 * Adam is working on FAQ and Terms page (somewhat jokingly)
 * Finish making a favourites list (?)
