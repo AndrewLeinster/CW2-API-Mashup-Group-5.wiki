@@ -50,3 +50,31 @@ Andrew, Adam, Iona, Laura
 ### To do
 * Start JS on homepage
 * Fix file linking
+
+
+# Meeting 5 - 5/12/22
+### People attended
+Everyone!
+
+### Things done during meeting
+* Adam, Iona and Andrew have overhauled the visuals of the home page, including:
+* * New background image
+* * Added a browser icon
+* * Added page icon
+* * Updated navbar
+* * Updated colours/buttons
+* * Fixed navbar links
+* Ricky started work on creating a dropdown menu for the cities input box
+* Laura worked on the cards on the homepage to make them more like the 'todo' list task from last week, and worked on a more info page
+* Iona did some work on creating saveable favourites between sessions
+
+
+### For next time:
+* Fill in all filler text
+* Adam is working on FAQ and Terms page (somewhat jokingly)
+* Finish making a favourites list (?)
+* Visually overhaul :
+* * About page
+* * More info page
+* * Fix ducks page
+* * Fix footer formatting
