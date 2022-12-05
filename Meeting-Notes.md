@@ -71,6 +71,7 @@ Everyone!
 
 ### To do
 * Fill in all filler text
+* Make header image tileable
 * Fix cards - not entirely what's happening
 * Adam is working on FAQ and Terms page (somewhat jokingly)
 * Finish making a favourites list (?)
