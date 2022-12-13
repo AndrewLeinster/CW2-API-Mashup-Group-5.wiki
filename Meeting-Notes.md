@@ -80,3 +80,55 @@ Everyone!
 * * More info page
 * * Fix ducks page
 * * Fix footer formatting
+
+
+# Meeting 6 - 8/12/22
+### People attended
+Andrew Adam Iona Ricky 
+
+### Things done during meeting
+Iona started on favourites
+Ricky's input validation ended up not working 
+Andrew and Adam visual fixes
+Work on auxiliary pages (faq and tos)
+Fixing duckpage link
+Fixing styling
+
+### To do
+* Fix more info page link on github
+* Make about pages
+* Adding buttons and style to 
+
+
+# Meeting 7 - 11/12/22
+### People attended
+Andrew Adam
+
+### Things done during meeting
+* Started work on changing theme
+* > Created a separate css file 
+* > Created a JS file to switch CSS links on push of a button
+
+### To do
+* Get CSS swap across all pages
+* Save to local storage to it saves preferences across sessions
+
+
+# Meeting 8 - 13/12/22
+### People attended
+Andrew Laura Iona
+
+### Things done during meeting
+Assessed issues we currently have
+Created a plan on how to solve them
+
+### To do
+fix issues we have 
+* github moreinfo link
+* fix confirmation via enter button
+* Fix favourites page
+* Add about page text
+* Get BikesApi working
+
+
+
