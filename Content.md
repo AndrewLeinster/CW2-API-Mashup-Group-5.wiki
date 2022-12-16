@@ -13,7 +13,7 @@ https://coolors.co/006d77-83c5be-edf6f9-ffddd2-e29578
 
 # More info page
 Map
-expected weather at time of booking 
+expected weather at time of booking ?
 
 # About 
 ## About API
