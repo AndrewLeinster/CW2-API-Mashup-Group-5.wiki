@@ -1,9 +1,8 @@
 ## Group roles
-* Laura - JS
-* Andrew - Organisation
+* Laura - API pioneer
+* Andrew - Organisation and styling
 * Adam - HTMl
 * Iona - CSS/design
-* Oscar - 
 * Rickie - Lead problem fixer
 
 ## Group responsibilities
