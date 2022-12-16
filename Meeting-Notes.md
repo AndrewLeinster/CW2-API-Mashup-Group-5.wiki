@@ -130,5 +130,17 @@ fix issues we have
 * Add about page text
 * Get BikesApi working
 
+# Meeting 9 - 16/12/22
+### People attended
+Andrew Laura Iona Rickie, (Adam was working on project but did not need to attend)
+
+### Things done during meeting
+Assessed issues we currently have
+Andrew worked on tidying the repo and fixing some more minor issues like icon for PWA
+All worked on getting favourites working
+Iona worked on populating the about page, and getting the group submission started
+
+### To do
+Hand project in!
 
 
